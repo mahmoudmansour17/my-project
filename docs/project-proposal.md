@@ -1,3 +1,5 @@
+Degree level: Bachelor’s
+
 # Project proposal
 
 an AI agent that plans vancomycin doses for invented patients, where every number comes from a tested drug-level model.
